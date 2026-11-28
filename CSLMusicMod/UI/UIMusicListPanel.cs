@@ -129,8 +129,14 @@ namespace CSLMusicMod.UI
             base.OnVisibilityChanged();
             if (!isVisible)
             {
-                MusicUI.SavedPanelPosition = absolutePosition;
-                ModOptions.SaveSettings();
+                // Don't save the position until the panel is fully initialized,
+                // otherwise the default (unpositioned) location would clobber
+                // the saved position before LoadPanelPosition() gets to read it.
+                if (m_Initialized)
+                {
+                    MusicUI.SavedPanelPosition = absolutePosition;
+                    ModOptions.SaveSettings();
+                }
                 return;
             }
 

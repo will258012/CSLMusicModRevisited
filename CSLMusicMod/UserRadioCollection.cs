@@ -203,9 +203,9 @@ namespace CSLMusicMod
             }
         }
 
-        private void CreateLegacyChannel(string name, string showName, string[] collections, string dir)
+        private void CreateLegacyChannel(string name, string displayName, string[] collections, string dir)
         {
-            UserRadioChannel channel = new UserRadioChannel(name, showName)
+            UserRadioChannel channel = new UserRadioChannel(name, displayName)
             {
                 m_IsLegacyPack = true,
                 m_Collections = new HashSet<string>(collections),

@@ -39,12 +39,10 @@ namespace CSLMusicMod
         // Post-launch
         public RadioChannelInfo m_VanillaChannelInfo;
 
-        public UserRadioChannel() { }
-
-        public UserRadioChannel(string name, string showName)
+        public UserRadioChannel(string name, string displayName)
         {
             m_Name = name;
-            m_DisplayName = showName;
+            m_DisplayName = displayName;
             m_Collections = new HashSet<string>() { name };
         }
 
@@ -110,10 +108,7 @@ namespace CSLMusicMod
                 string data = File.ReadAllText(filename);
                 JsonData json = JsonMapper.ToObject(data);
 
-                UserRadioChannel channel = new UserRadioChannel
-                {
-                    m_Name = (string)json["name"]
-                };
+                UserRadioChannel channel = new UserRadioChannel((string)json["name"], (string)json["name"]);
 
                 if (json.Keys.Contains("collections"))
                 {
