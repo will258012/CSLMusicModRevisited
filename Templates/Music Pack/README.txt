@@ -2,9 +2,9 @@
 Creating a music pack
 =========================
 
-More detailed documentation: https://github.com/rumangerst/CSLMusicMod/wiki
+Documentation: https://github.com/will258012/CSLMusicModRevisited/wiki/Creating-and-Publishing-Music-Packs
 
-How to create a music pack for CSL Music Mod http://steamcommunity.com/sharedfiles/filedetails/?id=422934383
+CSL Music Mod Revisited: https://steamcommunity.com/sharedfiles/filedetails/?id=3567203713
 
 1. Go to Source folder and open Mod.cs
 2. Replace <MyMusicPack_Techname> by the name of your pack (This must not contain any spaces)
